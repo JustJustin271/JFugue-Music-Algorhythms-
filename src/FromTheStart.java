@@ -343,3 +343,8 @@ public class FromTheStart {
         System.out.println("Saved FromTheStart.mid");
     }
 }
+
+/*
+ * Song reference: "From the Start" by Laufey (2023)
+ * Structure: Intro/Pickup -> Verse 1 -> Chorus -> Instrumental Solo -> Verse 2 -> Chorus -> Outro
+ */
